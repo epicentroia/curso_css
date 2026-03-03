@@ -1,0 +1,101 @@
+.contenedor, 
+.contenedor-padre, 
+.contenedor-scroll, 
+.contenedor-zindex{
+border: 2px solid black;
+margin: 20px 0;
+padding: 10px;
+    
+}
+.caja,
+.hijo-absolute,
+.boton-fixed,
+.elemento-sticky,
+.capa {
+  border: 1px solid red;
+  padding: 10px;
+}
+
+/* RELATIVE: se mueve con respecto a su posición inicial,
+si no se le pone top, left, right, bottom, se mueve con respecto a su posición inicial.
+los otros elementos no se ven afectados por el relative y respetan su posición inicial.
+*/
+.caja-relative{
+    position: relative;
+    top: 20px;
+    left: 30px;
+}
+
+.contenedor-padre{
+    position: relative;
+}
+/* BASOLUTE:se mueve respecto a su padre posicionado (padre posicionado con relative). 
+La caja "sale" del flujo del documento y si no tiene padre posicionado, se mueve respecto al body.
+los vecinos ocupan su lugar (como si la caja hubiera desaparecido).
+*/
+.hijo-absolute{
+    position: absolute;
+    top: 10px;
+    right: 10px;
+}
+
+/* FIXED: se mueve respecto a la ventana del navegador.
+La caja "sale" del flujo del documento y se mueve respecto a la ventana del navegador.
+los vecinos ocupan su lugar (como si la caja hubiera desaparecido).
+no le importa si el padre tiene position: relative, absolute, fixed, sticky, etc.
+*/
+.boton-fixed{
+    position: fixed;
+    /*lo mandamos abajo y a la derecha de la ventana del navegador*/
+    bottom: 30px;
+    right: 30px;    
+}
+
+
+/* para que el ejemplo de sticky funcione, se debe tener un contenedor con overflow-y: scroll.
+Sticky: se mueve con respecto a su posición inicial, pero si el contenedor tiene overflow-y: scroll,
+se mueve con respecto al contenedor.
+si el contenedor no tiene overflow-y: scroll, se mueve con respecto al body.
+el top: 0 es el punto de referencia para el sticky, cuando mueves el scroll y el elemento llega a top: 0, se queda fijo.
+*/
+.contenedor-scroll{
+    height: 200px;
+    overflow-y: scroll;
+}
+.elemento-sticky{
+    position: sticky;
+    top: 0;
+ 
+}
+
+.contenedor-zindex{
+    position: relative;
+    height: 200px;
+}
+.capa{
+    position: absolute;
+    width: 100px;
+    height: 100px;
+   
+}
+
+.capa-1{
+ 
+    background-color: blue;
+    top: 20px;
+    left: 20px;
+    z-index: 1;
+}
+
+.capa-2{
+    z-index: 2;
+    background-color: green;
+    top: 40px;
+    left: 40px;
+}
+.capa-3{
+    background-color: red;
+    top: 60px;
+    left: 60px;
+    z-index: 3;
+}

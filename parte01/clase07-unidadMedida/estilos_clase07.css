@@ -1,0 +1,49 @@
+.container{
+    border: 2px solid black;
+    padding: 16px;
+    margin-bottom: 16px;
+}
+.box{
+    border: 1px solid red;
+    padding: 16px;
+    margin-bottom: 16px;
+    background-color: #f1f1f1;
+
+}
+
+/* este widtn en px es fijo*/
+.box-px{
+    width: 200px;
+}
+/* este width en % es relativo al padre*/
+.box-percent{
+    width: 50%;
+}
+/* 1 rem sera igual al font-size del documento base html*/
+/* si el font-size del html es 16px, entonces 1 rem sera igual a 16px*/
+.box-rem{
+    width: 15rem;
+}
+
+
+/* este no se usa pero toma el font-size del padre*/
+.box-em{
+    font-size: 20px; /*por ejempo para este ejemplo se usara el font-size del padre que es 20px
+                     el problema que tenemos varias cajas acumuladas y cada una tiene diferente
+                     font-size, entonces el width de la caja sera relativo a la caja padre*/
+    width: 1em;
+}
+
+/*para este ejemplo ocupa el 30% del ancho de la pantalla
+es elastico porque puedes manipular el ancho de la pantalla
+y lo veras en directo*/
+.box-vw{
+    width: 30vw;
+}
+
+/*para este ejemplo ocupa el 30% del alto de la pantalla
+es elastico porque puedes manipular el alto de la pantalla
+y lo veras en directo*/
+.box-vh{
+    height: 30vh;
+}

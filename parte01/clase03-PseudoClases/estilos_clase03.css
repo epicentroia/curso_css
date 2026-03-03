@@ -1,0 +1,67 @@
+input:focus{
+    /*
+    outline: A diferencia de border, 
+    el outline (contorno) no ocupa espacio en el diseño 
+    (no mueve los elementos de alrededor al aparecer).
+    */
+
+    outline: 2px solid #3498db;
+    background-color: #e8f4f8;
+}
+    
+li:first-child{
+    color: green;
+    font-weight: bold;
+}
+li:last-child{
+    color: red;
+    font-weight: bold;
+}
+
+li:nth-child(2){
+    color: blue;
+    font-weight: bold;
+}
+/*
+odd: impares
+even: pares
+*/
+li:nth-child(odd){
+        background-color: #f0f0f0;
+}
+li:nth-child(even){
+    background-color: yellow;
+}
+ 
+tr:nth-child(odd){
+    background-color: #22b68a;
+}
+tr:nth-child(even){
+    background-color: #1e97ee;
+}
+.quote::after{
+    content: '"';
+    font-size: 24px;
+    font-weight: bold;
+    color: #3498db;
+    
+}
+.quote::before{
+    content: '"';
+    font-size: 24px;
+    font-weight: bold;
+    color: #3498db;
+}
+
+/*aplica estilos solo al primer caracter de un elemento*/
+.drop-cap::first-letter{
+    font-size: 24px;
+    font-weight: bold;
+    color: #3498db;
+}
+/*aplica estilos solo a la primera linea de un elemento*/
+.highlight-first::first-line{
+    font-size: 24px;
+    font-weight: bold;
+    color: #3498db;
+}
