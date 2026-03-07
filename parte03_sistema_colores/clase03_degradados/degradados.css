@@ -1,0 +1,48 @@
+div{
+    width:200px;
+    height:100px;
+    margin:10px;
+    padding:20px;
+    color: white;
+    display:inline-block;
+    text-align:center;
+    line-height:60px;
+
+}
+
+/*POR DEFECTO VA DE ARRIBA HACIA ABAJO*/
+.linear-simple{
+    background: linear-gradient(red, blue);
+}
+
+/* El degradado va hacia la derecha */
+.linear-direction{
+    background: linear-gradient(to right, red, blue);
+}
+
+/* El degradado va hacia abajo y a la derecha */
+.linear-diagonal{
+    background: linear-gradient(to bottom right, red, blue);
+}
+
+/* El degradado es circular simple va del centro hacia afuera */
+.radial-simple{
+    background: radial-gradient(circle, red, blue);
+}
+
+/*que empiece de arriba a la izquierda*/
+.radial-position{
+    background: radial-gradient(at top left, red, blue);
+}
+
+/* El degradado es multiple va hacia la derecha, es decir, va de un color a otro */
+.multiple-g{
+    background: linear-gradient(to right, red, blue, green, yellow, purple);
+}
+
+/* El degradado es multiple radial, es decir, va de un color a otro 
+y va del centro hacia afuera */
+.multiple-r{
+    background: radial-gradient(circle, red, blue, green, yellow, purple);
+}
+

@@ -1,0 +1,70 @@
+
+/* el HEX (HEXADECIMAL) VA DEL 0-9 Y DE LA A hasta F
+las 2 primeras posiciones son para el rojo,
+ las 2 siguientes para el verde y las 2 ultimas para el azul
+*/
+
+.color-hex{
+    
+    background-color: #ff0000;
+}
+/*
+.color-hex{
+    color: #00ff00;
+}
+.color-hex{
+    color: #0000ff;
+}
+*/
+/* RGB (RED GREEN BLUE) VA DEL 0-255*/
+.color-rgb{
+    background-color: rgb(0, 255, 0);
+}
+
+/*
+Los Tres Componentes de HSL
+Hue (Tono/Matiz): Se representa como un ángulo en una rueda de colores de 0 a 360.
+------------------
+0 o 360: Rojo.
+
+120: Verde.
+
+240: Azul.
+
+
+Saturation (Saturación): Se expresa en porcentaje (0% a 100%).
+------------------------
+0%: Gris total (sin color).
+
+100%: Color vibrante y puro.
+
+
+Lightness (Luminosidad): También en porcentaje (0% a 100%).
+------------------------
+0%: Negro absoluto.
+
+50%: El color puro (ni claro ni oscuro).
+
+100%: Blanco absoluto.
+*/
+.color-hsl{
+    background-color: hsl(204, 70%, 53%);
+}
+
+
+/*TRANSPARENCIA ALPHA VA DEL 0-1*/  
+/*EL CUARTO NUMERO DEFINE EL NIVEL DE TRANSPARENCIA*/
+.alpha-100{
+    background-color: rgba(0, 255, 0, 1);
+}
+.alpha-50{
+    background-color: rgba(0, 255, 0, 0.5);
+}
+.alpha-25{
+    background-color: rgba(0, 255, 0, 0.25);
+}
+
+/*TAMBIEN SE PUEDE USAR EL NOMBRE DEL COLOR*/
+.currentcolor{
+    color:chocolate
+}
