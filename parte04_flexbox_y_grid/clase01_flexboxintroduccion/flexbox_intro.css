@@ -1,0 +1,24 @@
+.container{
+    display: flex;
+    background: #f0f0f0;
+    padding:10px;
+    margin-bottom: 20px;
+    min-height: 100px;
+}
+.item{
+    background: #3498db;
+    color: #fff;
+    margin: 5px;
+    padding: 20px;
+}
+.column{
+    flex-direction: column;
+}
+
+.center{
+    justify-content: center;
+    height: 200px;
+}
+.align{
+    align-items: center;
+}

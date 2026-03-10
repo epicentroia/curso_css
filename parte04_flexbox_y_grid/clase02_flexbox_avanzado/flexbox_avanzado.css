@@ -1,0 +1,32 @@
+.container{
+    display: flex;
+    background: #f0f0f0;
+    padding:10px;
+    margin-bottom: 20px;
+    min-height: 100px;
+}
+
+.item{
+    background: #3498db;
+    color: #fff;
+    margin: 5px;
+    padding: 20px;
+    text-align: center;
+    
+}
+.grow{
+    flex-grow: 1;
+}
+
+.flex-1{
+    flex: 1;
+}
+.flex-2{
+    flex: 2;
+}
+.self-start{
+    align-self: start;
+}
+.self-end{
+    align-self: end;
+}
